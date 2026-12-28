@@ -1,26 +1,28 @@
 DIGITAL CONTROLLER TESTBENCH
 
-T01 Expected=0 Observed=0 PASS
-T02 Expected=0 Observed=0 PASS
-T03 Expected=0 Observed=0 PASS
-T04 Expected=0 Observed=0 PASS
-T05 Expected=0 Observed=0 PASS
-T06 Expected=0 Observed=0 PASS
-T07 Expected=0 Observed=0 PASS
-T08 Expected=1 Observed=1 PASS
-T09 Expected=0 Observed=0 PASS
-T10 Expected=0 Observed=0 PASS
-T11 Expected=0 Observed=0 PASS
-T12 Expected=0 Observed=0 PASS
-T13 Expected=0 Observed=0 PASS
-T14 Expected=0 Observed=0 PASS
-T15 Expected=0 Observed=0 PASS
-T16 Expected=0 Observed=0 PASS
-Missing input: PASS
-Constraint validation: PASS
-----------------------------
-Total Tests = 18
-Passed = 18
-Failed = 0
-testbench.sv:104: $finish called at 180 (1s)
-Done
+CASE | VALIDATION TYPE | EXP | OBS | STATUS
+T01  | Practice Data   |  0  |  0  | PASS
+T02  | Practice Data   |  0  |  0  | PASS
+T03  | Practice Data   |  0  |  0  | PASS
+T04  | Practice Data   |  0  |  0  | PASS
+T05  | Practice Data   |  0  |  0  | PASS
+T06  | Practice Data   |  0  |  0  | PASS
+T07  | Practice Data   |  0  |  0  | PASS
+T08  | Practice Data   |  1  |  1  | PASS
+T09  | Practice Data   |  0  |  0  | PASS
+T10  | Practice Data   |  0  |  0  | PASS
+T11  | Practice Data   |  0  |  0  | PASS
+T12  | Practice Data   |  0  |  0  | PASS
+T13  | Practice Data   |  0  |  0  | PASS
+T14  | Practice Data   |  0  |  0  | PASS
+T15  | Practice Data   |  0  |  0  | PASS
+T16  | Practice Data   |  0  |  0  | PASS
+T17  | Missing Value   |  x  |  x  | PASS
+T18  | Constraint      |  x  |  x  | PASS
+------------------------------------------
+Total Tests  = 18
+Passed Tests = 18
+Failed Tests = 0
+Pass Rate    = 100%
+RESULT: ALL VALIDATIONS SUCCESSFUL
+testbench.sv:123: $finish called at 180 (1s)
