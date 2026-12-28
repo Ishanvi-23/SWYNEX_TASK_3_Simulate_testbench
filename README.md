@@ -69,8 +69,8 @@ The separate `validation-results.csv` records three representative validation ca
 - `testbench.sv` – simulation testbench
 - `practice-data.csv` – original supplied input
 - `data-dictionary.csv` – supplied field descriptions
-- `validation-results.csv` – completed validation records
-- `task3_simulation_evidence.png` – screenshot of the simulation log
+- `validation.csv` – completed validation records
+- `task3_simulation_evidence.jpeg` – screenshot of the simulation log
 - `README.md` – this report
 
 ## Reproduction
