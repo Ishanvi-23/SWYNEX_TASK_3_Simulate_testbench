@@ -1,14 +1,16 @@
 module digital_controller (
+
     input wire reset,
     input wire enable,
     input wire input_a,
     input wire input_b,
-    output wire output_y
+    output wire out
+
 );
 
-assign output_y = (~reset) &
-                  enable &
-                  input_a &
-                  input_b;
+assign out = (~reset) &&
+             enable &&
+             input_a &&
+             input_b;
 
 endmodule
